@@ -1,0 +1,2 @@
+Welcome to oromianfeedsblog is your ultimate destination for News and information about oromoo cultureand customs. Explore our wide range of products and services, meet our team, and learn more about our mission and values. Whether you're a fashionista or just looking to update your wardrobe, oromoo has something for everyone. Follow us with us today and discover the the  oromianfeesblog.
+https://github.com/Jofri03/oromianfeedsblog.wiki.git
